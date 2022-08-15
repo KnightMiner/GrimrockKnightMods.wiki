@@ -22,8 +22,6 @@ In addition, there are some traits that are disabled by default that may be enab
 
 ### Classic Toorum
 
-![image](https://user-images.githubusercontent.com/12155288/184577702-7fde05aa-3fa6-45eb-a3c6-249220df5a6d.png)
-
 If you want a "classic Toorum", use the following settings (as seen in the screenshot above):
 * **Name**: Toorum
 * **Race**: Human
@@ -35,3 +33,5 @@ If you want a "classic Toorum", use the following settings (as seen in the scree
 * **Skills**: Heavy Weapons, Armor, Earth Magic
 
 Once you start the game, apply the extra skill point to armor to gain light armor proficiency.
+
+![image](https://user-images.githubusercontent.com/12155288/184577702-7fde05aa-3fa6-45eb-a3c6-249220df5a6d.png)
