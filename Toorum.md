@@ -1,5 +1,3 @@
-# Toorum
-
 The Toorum module is designed to allow a single member party challenge run similar to the secret Toorum mode in Grimrock 1.
 
 ## Usage
