@@ -11,6 +11,8 @@ The set bonuses module aims to make many armor sets more uniformly apply set bon
 * **Mirror** (5 pieces): 80% spell energy cost (not super happy with this bonus, it may change later)
 * **Valor** (6 pieces): +5 strength
 
+Note that lurker, chitin, and valor are not available on the Island of Nex (default dungeon), but they are available in some custom dungeons such as Lost City.
+
 ## Tooltips
 
 All set bonuses are listed as part of the tooltip on the chestplate.
