@@ -2,7 +2,7 @@ The reskilled module makes various tweaks to character skills to make both weake
 
 ## New character generation traits
 
-In the base game, ratlings have fewer unique traits than other race, and lizardmen have more unique traits. This module balances out that number by adding 1 new trait to most classes, and 2 new traits to ratlings so each race has 3 unique traits. To keep the final number even, 1 new trait is added that any class may use.
+In the base game, ratlings have fewer unique traits than other race, and lizardmen have more unique traits (though one of their traits is pretty weak). This module balances out that number by adding 1 new trait to most classes, and 2 new traits to ratlings so each race has 3 unique traits. To keep the final number even, 1 new trait is added that any class may use.
 
 List of new traits:
 * **Baker** (any class): Adds bread as a favorite food to the champion. For races that already have a favorite food, both bread and the original food are favorites.
@@ -11,12 +11,13 @@ List of new traits:
 * **Pirate Training** (ratling): Grants +15 accuracy with ranged weapons (missile, throwing, and firearms).
 * **Refined Palate** (ratling): Grants +3 health for each unique food eaten (there are around 20 unique foods in total, making this potentially +60 health). 
 * **Rock Skin** (minotaur): Grants +1 protection and +1 resist all for every 2 rocks carried.
+* **Poison Affinity** (lizardman): Causes the champion to heal from poison damage. Healing amount is based on poison resistance stat. Replaces poison immunity trait.
 
 ## Class changes
 
 ### Ranger
 
-The ranger is a new class specializing in stealth and mobility. They have 55 health (+7 per level) and 35 energy (+4 per level). In addition, the ranger gains 1 dexterity per level, as a result increasing both accuracy and evasion.
+The ranger is a new class specializing in stealth and mobility. They have 55 health (+7 per level) and 35 energy (+4 per level). The ranger also gains 1 dexterity per level, as a result increasing both accuracy and evasion. In addition, the evasion bonus of equipped clothes is doubled.
 
 The ranger is intended to incentivize dexterity weapons as there are far more ways to increase a champion's strength than to increase their dexterity. They are designed to be direct competition for the rogue, as before the rogue was one of the few classes that was good either light dexterity weapons or missile weapons.
 
@@ -49,27 +50,31 @@ Dual wielding is no longer limited to light weapons. In addition, you can dual w
 The following weapons are now allowed to dual wield:
 * **Throwing**: Throwing level 3 allows dual wielding throwing weapons. Throwing level 5 removes the dual wielding penalty so both hands deal full damage (replaces double throw).
 * **Firearms**: Pellet based guns can be dual wielded starting at level 3. See [[#Firearms rework]] for more details.
-* **Heavy Weapons**: Heavy weapons can dual wield with non-heavy weapons starting at level 3.
-* **Light Weapons**: At level 3, you can dual wield daggers with any other weapon that supports dual wielding, and non-daggers with any non-melee weapon. Level 5 allows dual wielding any light weapon with any other weapon.
-
-In addition, upon reaching 4th skill level of accuracy, dual wielding damage is boosted by 20% (except on throwing weapons at 5th level). This makes the penalty overall 72%, or 96% on rogues. This tweak may be too strong so is up for reconsideration.
+* **Light Weapons**: At level 3, you can dual wield light weapons with any other weapon that supports dual wielding, though the dagger restriction remains until level 5.
 
 ### Firearms rework
 
 Firearms are generally considered the weakest weapon in Grimrock. This module makes two buffs to firearms to make them more viable.
-* Firearms gain +25% damage per level. This incentivizes leveling the skill for more than preventing malfunctions, and gives a little extra boost to make up for firearms not being boosted by any stat.
+* Firearms gain +20% damage per level. This incentivizes leveling the skill for more than preventing malfunctions and is consistent with other weapon types.
 * Firearms can pull ammo from anywhere in the inventory (though not inside containers). This both allows using a firearm with a torch or shield, and dual wielding firearms as described above. The hand cannon is made two handed as part of this change.
 
-A future feature will be adding an indicator of remaining ammo to the firearm on the HUD.
+To make up for no longer being able to see ammo remaining in the second hand, the count of remaining ammo is shown next to the gun in the hand.
+
+### Heavy weapon boosts
+
+Heavy weapons on average are weaker than light weapons as light weapons gain both dual wielding and backstabbing. Two new heavy weapon traits are added to help compete:
+
+* At heavy weapons 3, heavy weapons gain an extra 10% chance of dealing a critical hits.
+* At accuracy 3, heavy weapon special attacks charge 25% faster.
 
 ### Other changes
 
-* Missile weapons now gain quick shot at 5th level, reducing the cooldown of missile weapons by 10%.
-* Dodge now grants 5 evasion per level instead of 3. In addition, at dodge level 2 you now gain stealth, which doubles evasion bonus of cloaks and grants +50% evasion to shields.
+* Missile weapons now gain sniper at 5th level, causing missile weapons to deal triple damage to far away targets.
+* Dodge now grants 5 evasion per level instead of 3. In the future one more trait will be added to dodge.
 * Athletics now gains satiated at level 4, which reduces food consumption by 15%.
 * Concentration gains archmage at 5th level, reducing spell energy costs by 20%
 * Each of the four elemental magics gains +2 to the corresponding base stat at 2nd skill level, similar to how they were boosted in Grimrock 1. This means fire gains strength, air dexterity, water willpower, and earth vitality.
-* The level required to cast force field is increased to concentration 4, as it is surprisingly cheap on skill points for one of the strongest spells.
+* The level required to cast force field is increased to concentration 3, as it is surprisingly cheap on skill points for one of the strongest spells.
 
 ## Mod compatibility
 
@@ -80,4 +85,4 @@ This module is set up to only enable most of the skill changes if the mod name i
 This module has special compatibility with the Guardians to work with its skill changes:
 * The firearms damage boost is disabled as Guardians makes its own firearms buffs. Firearm dual wielding is kept.
 * The athletics satiated boost is removed as Guardians adds two of its own athletics boosts.
-* Alchemy level 3 gains the gardener skill, which allows spices and wormroot to multiply in your inventory. This was added partly because the mod removes alchemy's traits in favor of selling them in tomes (making it the only skill with no level up traits) and partly because that mod gives you way too few spices for how much raw food you are given.
+* Alchemy level 3 gains the bloodborn skill, which allows blooddrops to multiply in your inventory. It works on non-alchemists, and alchemists will have blooddrops multiply faster.
