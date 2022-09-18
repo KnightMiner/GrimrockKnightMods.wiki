@@ -2,7 +2,7 @@ The set bonuses module aims to make many armor sets more uniformly apply set bon
 
 ## Bonuses
 
-* **Embalmers** (4 pieces): +50 health
+* **Embalmers** (4 pieces): +25 health
 * **Lurker** (4 pieces): +10 evasion
 * **Rogue** (5 pieces): +10 evasion
 * **Tribal** (4 pieces): spells deal 20% more damage
