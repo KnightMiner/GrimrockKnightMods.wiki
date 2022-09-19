@@ -44,3 +44,7 @@ Slings can now launch bombs. Not honestly sure why you would want to do it, but 
 ## Brew Bullets
 
 Bullets can be brewed using a single blackmoss, granting 5 bullets. Upon achieving bomb mastery, you gain 15 bullets per blackmoss. This both incentivizes alchemists as a gun user, and eases the worries of players who dislike weapons with finite uses.
+
+## Darkbolt skill boost
+
+Darkbolt damage is now boosted by the concentration skill. It still is worse in damage than poisonbolt, but its slightly more viable now.
